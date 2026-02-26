@@ -1,0 +1,18 @@
+{
+    "manifest_version": 3,
+    "name":"page analyzer",
+    "version":"1.0",
+    "description" : "analyze any page for its title, meta data & description",
+    "permissions" :["activeTab","scripting"],
+    "action":{
+        "default_popup" : "popup.html"
+    },
+    "content_scripts":[
+        {
+            "matches":["<all_urls>"],
+            "js":["content.js"]
+        }
+    ]
+
+
+}
